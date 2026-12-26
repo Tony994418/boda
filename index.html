@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#f7f3ed">
+  <meta name="description" content="Valentina & Sebastián. Celebremos juntos nuestra historia de amor.">
+
+  <title>Valentina & Sebastián | Nuestra Boda</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- PANTALLA DE BIENVENIDA -->
+
+  <div class="welcome-screen" id="welcomeScreen">
+
+    <div class="welcome-content">
+
+      <span class="welcome-overline">A CELEBRATION OF LOVE</span>
+
+      <div class="welcome-monogram">
+        V <span>&</span> S
+      </div>
+
+      <div class="welcome-line"></div>
+
+      <p class="welcome-message">
+        Tenemos algo muy especial<br>
+        que queremos compartir contigo.
+      </p>
+
+      <button class="open-invitation" id="openInvitation">
+        <span>DESCUBRIR INVITACIÓN</span>
+        <span class="open-arrow">↗</span>
+      </button>
+
+      <span class="welcome-footer">VALENTINA & SEBASTIÁN · 2027</span>
+
+    </div>
+
+    <div class="welcome-decoration decoration-one"></div>
+    <div class="welcome-decoration decoration-two"></div>
+
+  </div>
+
+
+  <!-- CONTENIDO PRINCIPAL -->
+
+  <main id="mainContent" class="main-content">
+
+    <!-- REPRODUCTOR DE MÚSICA -->
+    <audio id="weddingMusic" preload="none" loop>
+      <source src="assets/audio/musica-boda.mp3" type="audio/mpeg">
+    </audio>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Reproducir música" aria-pressed="false">
+      <span class="music-toggle-icon" id="musicToggleIcon">♫</span>
+      <span class="music-toggle-label" id="musicToggleLabel">ACTIVAR MÚSICA</span>
+    </button>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+
+        <span class="hero-eyebrow">THE BEGINNING OF FOREVER</span>
+
+        <div class="hero-names">
+          <h1 id="heroNames">Valentina <span>&</span> Sebastián</h1>
+        </div>
+
+        <div class="hero-separator">
+          <span></span>
+          <i>✧</i>
+          <span></span>
+        </div>
+
+        <p class="hero-date" id="heroDate">15 · MAYO · 2027</p>
+
+        <p class="hero-invitation">
+          Nos encantaría que formaras parte<br>
+          del día más especial de nuestras vidas.
+        </p>
+
+        <a href="#ourStory" class="discover-link">
+          DESCUBRE NUESTRA HISTORIA
+          <span>↓</span>
+        </a>
+
+      </div>
+
+      <div class="hero-number">01 — 05</div>
+
+    </section>
+
+
+    <!-- FRASE -->
+
+    <section class="quote-section reveal">
+
+      <span class="section-overline">A LITTLE PIECE OF OUR STORY</span>
+
+      <div class="quote-decoration">“</div>
+
+      <h2>
+        Hay historias que merecen<br>
+        ser contadas para siempre.
+      </h2>
+
+      <p>
+        Y la nuestra apenas está comenzando.
+      </p>
+
+      <span class="quote-signature">V & S</span>
+
+    </section>
+
+
+    <!-- HISTORIA -->
+
+    <section class="story-section" id="ourStory">
+
+      <div class="story-image reveal">
+        <img
+          src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85"
+          alt="Una celebración de amor"
+          loading="lazy"
+        >
+        <span class="image-caption">A MOMENT TO REMEMBER</span>
+      </div>
+
+      <div class="story-content reveal">
+
+        <span class="section-overline">OUR LOVE STORY</span>
+
+        <h2>
+          Todo comenzó<br>
+          con una mirada...
+        </h2>
+
+        <div class="small-divider">✧</div>
+
+        <p>
+          Sin imaginarlo, dos caminos se encontraron para
+          escribir una historia maravillosa. Entre sonrisas,
+          sueños y momentos inolvidables, descubrimos que
+          queríamos compartir la vida juntos.
+        </p>
+
+        <p>
+          Hoy queremos celebrar ese amor y comenzar
+          una nueva aventura rodeados de las personas
+          que más queremos.
+        </p>
+
+        <span class="story-signature">Con amor, V & S</span>
+
+      </div>
+
+    </section>
+
+
+    <!-- FECHA Y CUENTA REGRESIVA -->
+
+    <section class="countdown-section reveal">
+
+      <div class="countdown-background"></div>
+
+      <div class="countdown-content">
+
+        <span class="section-overline">SAVE THE DATE</span>
+
+        <h2>El gran día se acerca</h2>
+
+        <p class="countdown-date" id="countdownDate">
+          15 de mayo de 2027
+        </p>
+
+        <div class="countdown" id="countdown">
+
+          <div class="time-box">
+            <strong id="days">000</strong>
+            <span>DÍAS</span>
+          </div>
+
+          <div class="time-box">
+            <strong id="hours">00</strong>
+            <span>HORAS</span>
+          </div>
+
+          <div class="time-box">
+            <strong id="minutes">00</strong>
+            <span>MINUTOS</span>
+          </div>
+
+          <div class="time-box">
+            <strong id="seconds">00</strong>
+            <span>SEGUNDOS</span>
+          </div>
+
+        </div>
+
+        <div class="countdown-bottom">
+          UNTIL WE SAY I DO
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CEREMONIA Y RECEPCIÓN -->
+
+    <section class="event-section reveal">
+
+      <div class="event-heading">
+
+        <span class="section-overline">JOIN OUR CELEBRATION</span>
+
+        <h2>
+          Un día para<br>
+          recordar siempre.
+        </h2>
+
+        <p>
+          Nos hará muy felices compartir este momento contigo.
+        </p>
+
+      </div>
+
+      <div class="event-cards">
+
+        <article class="event-card">
+
+          <div class="event-icon">✧</div>
+
+          <span class="event-label">THE CEREMONY</span>
+
+          <h3>La ceremonia</h3>
+
+          <div class="event-divider"></div>
+
+          <p class="event-time" id="ceremonyTime">04:00 PM</p>
+
+          <p class="event-place" id="ceremonyPlace">
+            Iglesia de San Pedro
+          </p>
+
+          <p class="event-address" id="ceremonyAddress">
+            Av. Principal 123 · Lima
+          </p>
+
+          <a href="#" id="ceremonyMap" target="_blank" rel="noopener">
+            VER UBICACIÓN ↗
+          </a>
+
+        </article>
+
+
+        <article class="event-card">
+
+          <div class="event-icon">✧</div>
+
+          <span class="event-label">THE RECEPTION</span>
+
+          <h3>La celebración</h3>
+
+          <div class="event-divider"></div>
+
+          <p class="event-time" id="receptionTime">06:00 PM</p>
+
+          <p class="event-place" id="receptionPlace">
+            Jardín de los Sueños
+          </p>
+
+          <p class="event-address" id="receptionAddress">
+            Camino Real 456 · Lima
+          </p>
+
+          <a href="#" id="receptionMap" target="_blank" rel="noopener">
+            VER UBICACIÓN ↗
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ITINERARIO DE LA BODA -->
+    <section class="itinerary-section reveal" id="weddingItinerary">
+      <div class="itinerary-heading">
+        <span class="section-overline">A DAY TO REMEMBER</span>
+        <h2>Un día lleno de<br>momentos especiales.</h2>
+        <p>Queremos compartir contigo cada instante de esta celebración.</p>
+      </div>
+      <div class="itinerary-list" id="itineraryList" aria-label="Itinerario de la boda"></div>
+      <p class="itinerary-note">Los horarios son referenciales y pueden tener pequeños ajustes.</p>
+    </section>
+
+
+    <!-- GALERÍA -->
+
+    <section class="gallery-section reveal">
+
+      <div class="gallery-heading">
+
+        <span class="section-overline">OUR FAVORITE MOMENTS</span>
+
+        <h2>Memorias que llevaremos<br>en el corazón.</h2>
+
+      </div>
+
+      <div class="gallery-grid">
+
+        <img
+          src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85"
+          alt="Momento especial de una boda"
+          loading="lazy"
+        >
+
+        <img
+          src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=900&q=85"
+          alt="Detalles románticos"
+          loading="lazy"
+        >
+
+        <img
+          src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=900&q=85"
+          alt="Celebración de boda"
+          loading="lazy"
+        >
+
+      </div>
+
+    </section>
+
+
+    <!-- VISOR DE GALERÍA -->
+    <div class="gallery-lightbox" id="galleryLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Fotografía ampliada">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Cerrar fotografía">×</button>
+      <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" type="button" aria-label="Fotografía anterior">‹</button>
+      <img id="lightboxImage" src="" alt="Fotografía ampliada">
+      <button class="lightbox-arrow lightbox-next" id="lightboxNext" type="button" aria-label="Fotografía siguiente">›</button>
+      <p class="lightbox-counter" id="lightboxCounter"></p>
+    </div>
+
+
+    <!-- DRESS CODE -->
+
+    <section class="dresscode-section reveal">
+
+      <span class="section-overline">THE WEDDING STYLE</span>
+
+      <div class="dresscode-symbol">♧</div>
+
+      <h2>Código de vestimenta</h2>
+
+      <p class="dresscode-main">FORMAL ELEGANTE</p>
+
+      <p class="dresscode-description">
+        Queremos que nos acompañes luciendo tu mejor versión
+        para esta celebración tan especial.
+      </p>
+
+      <div class="dresscode-colors">
+        <span style="background:#ded0bd"></span>
+        <span style="background:#a99b88"></span>
+        <span style="background:#665c50"></span>
+        <span style="background:#f0e9df"></span>
+      </div>
+
+      <p class="dresscode-note">
+        Reservamos el blanco y sus tonalidades para la novia.
+      </p>
+
+    </section>
+
+
+    <!-- CONFIRMACIÓN -->
+
+    <section class="rsvp-section reveal">
+
+      <div class="rsvp-image"></div>
+
+      <div class="rsvp-content">
+
+        <span class="section-overline">WE WOULD LOVE TO SEE YOU</span>
+
+        <h2>
+          Tu presencia<br>
+          es nuestro mejor regalo.
+        </h2>
+
+        <p>
+          Nos encantaría contar contigo en este día tan
+          importante. Por favor, confírmanos tu asistencia.
+        </p>
+
+        <a href="#" id="rsvpButton" class="rsvp-button" target="_blank" rel="noopener">
+          CONFIRMAR ASISTENCIA ↗
+        </a>
+
+        <span class="rsvp-deadline">
+          AGRADECEMOS TU CONFIRMACIÓN
+        </span>
+
+      </div>
+
+    </section>
+
+
+    <!-- LIBRO DE FELICITACIONES -->
+    <section class="guestbook-section reveal" id="guestbook">
+      <div class="guestbook-inner">
+        <span class="section-overline">A NOTE FROM THE HEART</span>
+        <h2>Déjanos unas<br>palabras de amor.</h2>
+        <p>Nos hará mucha ilusión recibir tus buenos deseos y guardar este recuerdo de nuestro día.</p>
+        <form class="guestbook-form" id="guestbookForm">
+          <label for="guestName">TU NOMBRE</label>
+          <input id="guestName" name="guestName" type="text" maxlength="60" placeholder="¿Cómo te llamas?" required>
+          <label for="guestMessage">TU MENSAJE</label>
+          <textarea id="guestMessage" name="guestMessage" rows="4" maxlength="500" placeholder="Escribe aquí tus felicitaciones..." required></textarea>
+          <button type="submit" class="guestbook-submit">ENVIAR FELICITACIÓN ↗</button>
+          <span class="guestbook-feedback" id="guestbookFeedback" role="status" aria-live="polite"></span>
+        </form>
+        <p class="guestbook-note">Tu mensaje se enviará directamente a los novios por WhatsApp.</p>
+      </div>
+    </section>
+
+
+    <!-- CIERRE -->
+
+    <footer class="footer">
+
+      <span class="footer-overline">AND SO, THE ADVENTURE BEGINS</span>
+
+      <h2>Valentina <span>&</span> Sebastián</h2>
+
+      <div class="footer-divider">✧</div>
+
+      <p>Con todo nuestro amor, esperamos verte.</p>
+
+      <span class="footer-date">15 · 05 · 2027</span>
+
+      <div class="footer-brand">
+        CREATED WITH LOVE BY
+        <strong>ILUSIONA STUDIO</strong>
+      </div>
+
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
